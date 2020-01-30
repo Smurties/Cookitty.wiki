@@ -1,4 +1,6 @@
 # User stories
+
+**Must have**
 * As a user, I want to sign up through OAuth.
 * As a user, I want to log in through OAuth. 
 * As a user, I want to upload my recipe. 
