@@ -1,1 +1,1 @@
-Final product: April 7th, 2020 
+Final product - April 7th, 2020 
