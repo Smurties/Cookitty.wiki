@@ -11,6 +11,7 @@
 * As a user, I want to fork(copy) other recipes. 
 * As a user, I want to view my forked recipes. 
 * As a user, I want to edit my forked recipes. 
+* As a user, I want to unfork(delete) my forked recipes. 
 * Hosting 
 
 **Nice to have**
