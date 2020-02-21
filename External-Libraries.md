@@ -8,5 +8,6 @@
 
 **Express**: https://github.com/expressjs/express, MIT
 
-**Mongoose**: https://github.com/Automattic/mongoose/
+**Mongoose**: https://github.com/Automattic/mongoose/, MIT
 
+**native-base**: https://github.com/GeekyAnts/NativeBase, Apache-2.0
