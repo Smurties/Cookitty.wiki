@@ -1,1 +1,12 @@
-References to external libraries used. 
+## _Reuse Statements_
+
+**React-Native**: https://facebook.github.io/react-native/, MIT
+
+**Nodejs**: https://github.com/nodejs, personal license
+
+**Redux** : https://redux.js.org/, MIT
+
+**Express**: https://github.com/expressjs/express, MIT
+
+**Mongoose**: https://github.com/Automattic/mongoose/
+
