@@ -12,4 +12,4 @@
 
 **native-base**: https://github.com/GeekyAnts/NativeBase, Apache-2.0
 
-**react-native-router-flux**:https://github.com/aksonov/react-native-router-flux.git, MIT
+**react-native-router-flux**: https://github.com/aksonov/react-native-router-flux.git, MIT
