@@ -12,4 +12,8 @@
 
 **native-base**: https://github.com/GeekyAnts/NativeBase, Apache-2.0
 
+**react-native-elements**: https://github.com/react-native-elements/react-native-elements, MIT
+
 **react-native-router-flux**: https://github.com/aksonov/react-native-router-flux.git, MIT
+
+**react-native-vector-icons**: https://github.com/oblador/react-native-vector-icons, MIT
