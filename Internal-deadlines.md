@@ -6,11 +6,19 @@
   </tr>
   <tr>
     <td>Feb 2nd, 2020 - Feb 16th, 2020</td>
-    <td>OAuth Login/Signup </td>
+    <td>OAuth Login/Signup - extended </td>
   </tr>
   <tr>
     <td>Feb 16th, 2020 - Feb 23rd, 2020</td>
-    <td>MVP</td>
+    <td>MVP - extended</td>
+  </tr>
+ <tr>
+    <td>Feb 24th, 2020 - March 2nd, 2020</td>
+    <td>Viewing Recipe, Login/Signup</td>
+  </tr>
+<tr>
+    <td>March 6th</td>
+    <td>Uploading recipe</td>
   </tr>
   <tr>
     <td>March, 2020</td>
