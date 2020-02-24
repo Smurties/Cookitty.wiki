@@ -17,7 +17,7 @@
     <td>Viewing Recipe, Login/Signup</td>
   </tr>
 <tr>
-    <td>March 6th</td>
+    <td>March 6th, 2020</td>
     <td>Uploading recipe</td>
   </tr>
   <tr>
