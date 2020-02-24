@@ -17,3 +17,5 @@
 **react-native-router-flux**: https://github.com/aksonov/react-native-router-flux.git, MIT
 
 **react-native-vector-icons**: https://github.com/oblador/react-native-vector-icons, MIT
+
+**react-native-form-validator**: https://github.com/perscrew/react-native-form-validator, ISC
