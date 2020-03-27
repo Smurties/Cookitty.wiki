@@ -26,6 +26,6 @@
   </tr>
 <tr>
     <td>April 7th, 2020</td>
-    <td>Idea fund presentation</td>
+    <td>Idea fund presentation - cancelled due to covid-19</td>
   </tr>
 </table>
